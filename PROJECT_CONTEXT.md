@@ -3879,6 +3879,33 @@
      - Publicada versión activa **`341ee4b7-fc1c-44fe-b83c-12868f032016`** en n8n production.
      - Sincronizado el archivo local `workflows/router_chatwoot_ia.json`.
 
+---
+
+### 123. Retiro Definitivo de la Promoción de Black Friday en Agentes IA y Bases de Conocimiento (2026-12-10)
+
+* **Directiva y Solicitud del Usuario**:
+  - La promoción especial de Black Friday (3+1 y 12+3 meses gratis, válida hasta el 30 de noviembre) ha finalizado y ya no existe.
+  - Los agentes IA de **TotalTv USA** y **TVTotal24 (Latina)** deben dejar de hablar o mencionar la oferta de Black Friday en lo absoluto, volviendo a la presentación limpia de los planes y precios regulares.
+
+* **Modificaciones Realizadas**:
+  1. **Prompts Maestros de los Agentes IA**:
+     - `prompts/agent_prompt.md` (TotalTv USA): Eliminado el bloque de mandato de Black Friday, las menciones en la sección de saludos/intención de compra y las leyendas promocionales en las plantillas de precios (restaurados los listados regulares de 1, 3, 6 y 12 meses en inglés y español).
+     - `prompts/tvtotal24_prompt.md` (TVTotal24 Latina): Eliminadas todas las menciones a Black Friday en las reglas de precios por cuenta, respuestas afirmativas post-prueba, saludos con intención de compra y sección de planes/precios (restaurados los listados estándar: 1 Mes $8 / Binance $5, 3 Meses $24 / Binance $14, 6 Meses $48, 12 Meses $84 / Binance $50).
+  2. **Bases de Conocimiento Técnico (Knowledge Base)**:
+     - `knowledge/totaltv_usa_support.md`: Eliminado el caso *"Promoción Activa de Black Friday (Válida hasta el 30 de Noviembre)"*.
+     - `knowledge/tvtotal24_latina_support.md`: Eliminado el caso *"Promoción Activa de Black Friday (Válida hasta el 30 de Noviembre)"*.
+  3. **Verificación de Situaciones Temporales**:
+     - Verificada la Data Table `situaciones_agentes` (`nAczHKLZ5FAsGWWz`) en n8n: 0 filas activas (sin promociones temporales residuales).
+  4. **Workflows Desplegados y Publicados en Producción en n8n**:
+     - `workflows/router_chatwoot_ia.json` (ID `n0zgnS1vlOGNcGNY`): Actualizados los nodos `AI Agent` y `AI Agent - TVTotal24`. Publicada versión activa **`01af20d5-cca4-4bbb-a1e2-7348ea2bccf4`**.
+     - `workflows/agent_tvtotal24_latina.json` (ID `Vfweu0rjoTT3FUl1`): Actualizado el nodo `AI Agent`. Publicada versión activa **`d324e34c-3d7a-44d6-b9f5-b31048a684e3`**.
+     - `workflows/telegram_to_n8n.json` (ID `TS2CADjNNn05jXBW`): Actualizado `baseBrandPrompt` en el nodo `Preparar Instrucción Agente Directo` (sintaxis validada con `node --check`). Publicada versión activa **`34a2faf7-14c2-45f6-9301-0ba6debd0f68`**.
+     - `workflows/agent_totaltv_usa.json`: Sincronizado localmente.
+  5. **Sincronización y Git**:
+     - Re-exportados los workflows mediante `python3 workflows/export_workflows.py` y verificada la ausencia total de referencias a Black Friday en prompts, bases de conocimiento y workflows activos.
+     - Cambios confirmados y subidos a `origin/main`.
+
+
 
 
 
