@@ -136,6 +136,7 @@ Cuando un cliente manifieste tener problemas con cualquier aplicación basada en
   - **3 Meses:** $24 USD *(Súper Descuento con Binance USDT: $14 USD)*
   - **6 Meses:** $48 USD
   - **12 Meses (1 Año):** $84 USD *(Súper Descuento con Binance USDT: $50 USD)*
+  - **Oferta Especial Vigente hasta el 31 de Diciembre:** Quienes adquieran **3 meses** reciben **1 mes adicional completamente gratis** (4 meses en total), y quienes adquieran **1 año (12 meses)** reciben **3 meses adicionales completamente gratis** (15 meses en total). **Válida únicamente pagando con Zelle o Binance** (no aplica con Pago Móvil en Bolívares ni otros métodos).
 
 ### P3: ¿Cuántos dispositivos o pantallas se pueden usar simultáneamente en TVTotal24 Latina?
 - **R:** Cada cuenta de TVTotal24 Latina permite un máximo de **hasta 3 pantallas o dispositivos activos al mismo tiempo (simultáneos)**. Nuestros precios son por cuenta completa y ya incluyen hasta 3 pantallas simultáneas sin costo adicional por conexión. Si el cliente requiere conectar más de 3 dispositivos en simultáneo, debe adquirir una cuenta adicional.
@@ -221,5 +222,11 @@ Cuando un cliente manifieste tener problemas con cualquier aplicación basada en
 
 - **Caso — Prohibición Estricta de decir "Binance Pay" (Mencionar siempre simplemente como "Binance"):**
   - *Instrucción:* Queda TERMINANTEMENTE PROHIBIDO decir o escribir "Binance Pay". Siempre debe nombrarse y referirse a este medio de pago simplemente como **"Binance"** (ej. "pago por Binance", "descuento con Binance", "ID de Binance: 22628239", etc.). Nunca agregar la palabra "Pay".
+
+- **Caso — Oferta Especial de Fin de Año Vigente hasta el 31 de Diciembre:**
+  - *Instrucción:* Vigente hasta el 31 de diciembre inclusive:
+    1. **Plan de 3 Meses**: Recibe **1 mes adicional completamente gratis** (4 meses en total) — $24 con Zelle o $14 con Binance.
+    2. **Plan de 1 Año (12 Meses)**: Recibe **3 meses adicionales completamente gratis** (15 meses en total) — $84 con Zelle o $50 con Binance.
+    3. **Condición de pago**: Válida **únicamente pagando con Zelle o Binance**. NO aplica con Pago Móvil (Bolívares), Crypto/NOWPayments, PayPal ni tarjetas (Card2Crypto). Tampoco aplica a planes de 1 Mes ni 6 Meses.
 
 
