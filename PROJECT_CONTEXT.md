@@ -3930,6 +3930,34 @@
      - Re-exportados todos los workflows mediante `python3 workflows/export_workflows.py` (sin cambios no deseados en otros flujos ni en TotalTv USA).
      - Cambios confirmados y subidos a `origin/main`.
 
+---
+
+### 125. Migración del Endpoint de la API Reseller de MVPlay a HTTPS (`https://nk8ss.coo136.ch:443/pooqkDEG/reseller/index.php`) (2026-12-19)
+
+* **Contexto y Problema Detectado**:
+  - Fallos al intentar generar pruebas gratuitas de TVTotal24 o ejecutar renovaciones/consultas automáticas contra el panel MVPlay.
+  - Revisión de ejecuciones en n8n (`kh10aaenUURvi7Ji`, ejecuciones `#45673`, `#45674` y `#47599`) confirmó error en el nodo `Crear Linea MVPlay`: *"The connection cannot be established, this usually occurs due to an incorrect host (domain) value"*.
+
+* **Diagnóstico de Causa Raíz**:
+  - Los 3 workflows integrados con MVPlay apuntaban aún al dominio antiguo **`http://1395.cooteg.ch:2095/pooqkDEG/reseller/index.php`**.
+  - El host `1395.cooteg.ch` quedó completamente dado de baja en DNS (`Name or service not known`).
+  - Se validó en vivo (con verificación SSL estricta, tanto `GET` como `POST x-www-form-urlencoded` para `user_info`, `packages` y `get_lines`) que el endpoint activo HTTPS es **`https://nk8ss.coo136.ch:443/pooqkDEG/reseller/index.php`**, respondiendo `200 OK` / `STATUS_SUCCESS` para el revendedor `TtvLat2025` (ID `740`, créditos activos: `628.01`).
+
+* **Modificaciones Desplegadas y Publicadas en Producción en n8n**:
+  1. `workflows/tool_create_mvplay_trial.json` (ID `kh10aaenUURvi7Ji`):
+     - Actualizados nodos `Crear Linea MVPlay` y `Crear Linea Auto MVPlay` a `https://nk8ss.coo136.ch:443/pooqkDEG/reseller/index.php`.
+     - Publicada versión activa **`a1235489-2edc-43e5-ad3f-0bc4dd14d3ff`**.
+  2. `workflows/tool_get_mvplay_credentials.json` (ID `gyTc5A6r5TNRgJCs`):
+     - Actualizado nodo `Consultar MVPlay` a `https://nk8ss.coo136.ch:443/pooqkDEG/reseller/index.php`.
+     - Publicada versión activa **`a0e3ba22-bb61-4a4e-bd0f-0524969c913e`**.
+  3. `workflows/tool_renovar_mvplay_tvtotal24.json` (ID `0Go7n1S2CQZr548G`):
+     - Actualizado `mvplayBase` en el nodo `Validar y Procesar Renovacion` a `https://nk8ss.coo136.ch:443/pooqkDEG/reseller/index.php` (sintaxis validada con `node -c` y limpiada clave residual `parameters.parameters`).
+     - Publicada versión activa **`8d865756-0ce7-4bd0-9ee0-35d1e065416b`**.
+  4. **Documentación y Git**:
+     - Actualizado `docs/mvplay_api.md` con el endpoint HTTPS vigente.
+     - Re-exportados workflows con `python3 workflows/export_workflows.py` verificando `0` ocurrencias restantes de `1395.cooteg.ch` en `workflows/`.
+     - Cambios confirmados y subidos a `origin/main`.
+
 
 
 

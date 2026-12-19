@@ -7,10 +7,11 @@ All API requests require the `api_key` parameter. Include it as a query paramete
 
 ## Base URL Format
 ```http
-http://{server-dns}:{stream-port}/{api-access-code}/reseller/index.php
+https://nk8ss.coo136.ch:443/pooqkDEG/reseller/index.php
 ```
-* **Server DNS / Port:** E.g. `http://wk.mvpl.uk:2082` or `http://panel.mvpl.uk:2086`
-* **API Access Code:** Unique code for the reseller account (found in panel under API Settings).
+* **Active Production Endpoint (2026-12):** `https://nk8ss.coo136.ch:443/pooqkDEG/reseller/index.php` *(TLS/HTTPS válido)*.
+* **Deprecated / Dead Endpoints:** `http://1395.cooteg.ch:2095/pooqkDEG/reseller/index.php` (DNS dado de baja), `http://wk.mvpl.uk:2082`, `http://panel.mvpl.uk:2086`.
+* **API Access Code:** `pooqkDEG` (Unique code for the reseller account, found in panel under API Settings).
 * **API Key:** `ace3cacdfd48afdec756ec214ec0793f` (User: `TtvLat2025`).
 
 ---

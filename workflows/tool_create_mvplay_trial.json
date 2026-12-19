@@ -3,12 +3,12 @@
   "name": "Tool - Create MVPlay Trial",
   "active": true,
   "isArchived": false,
-  "versionId": "5ea43577-110f-4f33-89fc-3c4ad705c394",
-  "activeVersionId": "5ea43577-110f-4f33-89fc-3c4ad705c394",
+  "versionId": "a1235489-2edc-43e5-ad3f-0bc4dd14d3ff",
+  "activeVersionId": "a1235489-2edc-43e5-ad3f-0bc4dd14d3ff",
   "triggerCount": 0,
   "nodeCount": 17,
   "createdAt": "2026-08-28T16:29:29.425Z",
-  "updatedAt": "2026-11-25T00:38:09.120Z",
+  "updatedAt": "2026-12-19T23:58:06.656Z",
   "settings": {
     "executionOrder": "v1",
     "availableInMCP": true
@@ -398,7 +398,7 @@
       ],
       "parameters": {
         "method": "POST",
-        "url": "http://1395.cooteg.ch:2095/pooqkDEG/reseller/index.php",
+        "url": "https://nk8ss.coo136.ch:443/pooqkDEG/reseller/index.php",
         "sendBody": true,
         "contentType": "form-urlencoded",
         "bodyParameters": {
@@ -602,7 +602,7 @@
       ],
       "parameters": {
         "method": "POST",
-        "url": "http://1395.cooteg.ch:2095/pooqkDEG/reseller/index.php",
+        "url": "https://nk8ss.coo136.ch:443/pooqkDEG/reseller/index.php",
         "sendBody": true,
         "contentType": "form-urlencoded",
         "bodyParameters": {
