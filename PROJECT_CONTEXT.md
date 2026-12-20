@@ -3958,6 +3958,35 @@
      - Re-exportados workflows con `python3 workflows/export_workflows.py` verificando `0` ocurrencias restantes de `1395.cooteg.ch` en `workflows/`.
      - Cambios confirmados y subidos a `origin/main`.
 
+---
+
+### 126. Mejora de `/agent` en Telegram (`telegram_to_n8n`): Acceso Completo a Herramientas por Marca, Modo Silencioso (`mute`) y Ayuda Actualizada (`/help` y `/?`) (2026-12-19)
+
+* **Solicitud del Usuario**:
+  1. Conectar el comando `/agent` en Telegram para que pueda invocar todas las herramientas del agente IA (creación de pruebas, consulta de credenciales, Pago Móvil, links de pago, renovaciones, transferencia a humano, etc.).
+  2. Agregar soporte para **modo silencioso (`mute`)**: `/agent <id_conversacion> mute <instruccion>` ejecuta la instrucción y herramientas usando los datos de la conversación `#id` **sin escribir absolutamente nada al cliente ni en Chatwoot**, devolviendo el resultado únicamente al administrador en Telegram.
+  3. Actualizar `/help` y `/?` en el bot de Telegram con instrucciones claras de ambos modos.
+
+* **Arquitectura Implementada en `Telegram to N8N` (`TS2CADjNNn05jXBW`)**:
+  1. **`Parsear y Calcular Comando`**:
+     - Detecta el modificador opcional `mute` (case-insensitive) inmediatamente después del `<id_conversacion>` tanto en `/agent` como en `/agente` (`isMute: true/false`).
+     - Actualizado `COMMAND_REGISTRY` (que alimenta `/help` y `/?`) con dos entradas explícitas: `/agent <id_conversacion> <instruccion>` (con herramientas) y `/agent <id_conversacion> mute <instruccion>` (modo silencioso solo admin).
+  2. **`Preparar Instrucción Agente Directo`**:
+     - Extrae `contact_id`, `contact_email`, `contact_phone`, `contact_usuario`, `labels`, `isTVTotal24`, `isMute` e historial ampliado (últimos 12 mensajes de hasta 400 caracteres; en modo `mute` incluye también notas privadas para máximo contexto del administrador).
+     - Adapta las instrucciones del sistema y del usuario cuando `isMute === true` para responder directamente al administrador con los datos/resultados completos.
+  3. **Reemplazo de LLM sin herramientas por Agentes LangChain con Herramientas Completas**:
+     - Eliminado el nodo HTTP básico `Generar Respuesta LLM Anthropic`.
+     - Agregado `¿Marca Agente Directo?`, `Anthropic Chat Model (Directo)` (`claude-haiku-5-5`), `AI Agent - TVTotal24 (Directo)` y `AI Agent - TotalTv USA (Directo)`.
+     - **Herramientas conectadas a TVTotal24**: `crear_prueba_tvtotal24` (`kh10aaenUURvi7Ji`), `obtener_credenciales_tvtotal24` (`gyTc5A6r5TNRgJCs`), `calcular_pago_movil` (`4AYo7CX3Ou1K2yXH`), `generar_link_card2crypto_tvtotal24` (`OCrN0N77qR9Gqppx`), `renovar_cuenta_mvplay_tvtotal24` (`0Go7n1S2CQZr548G`), `transfer_to_human_tool` (`xam0WV65gvTbXcIx`).
+     - **Herramientas conectadas a TotalTv USA**: `create_trial_tool` (`e1R7zQorWBaaqgou`), `obtener_credenciales_totaltv_usa` (`Ub1ZMCeelck3kAiW`), `getpaymentlink` (`3dBu0SNABE2pKCqU`), `transfer_to_human_tool` (`xam0WV65gvTbXcIx`).
+  4. **Compuerta de Modo Silencioso (`¿Enviar a Chatwoot? (No Mute)`)**:
+     - Rama `true` (normal, no mute): envía la respuesta al cliente vía `Responder en Chatwoot Directo` → `Preparar Confirmación Agente` → Telegram admin (`✅ Instrucción Ejecutada`).
+     - Rama `false` (`mute`): **omite completamente `Responder en Chatwoot Directo`** y va directo a `Preparar Confirmación Agente` → Telegram admin (`🔇 Instrucción Ejecutada en MODO MUTE (Solo Admin)`).
+  5. **Despliegue, Verificación y Git**:
+     - Publicada en n8n la versión activa **`f6bb7124-6db4-4d89-a169-dd905c296649`** (38 operaciones atómicas).
+     - Probado el parser con 6 casos en Node.js (`/help`, `/?`, `/agent`, `/agent mute`, `/agente MUTE`, error de sintaxis).
+     - Exportado `workflows/telegram_to_n8n.json` y subido a `origin/main`.
+
 
 
 
