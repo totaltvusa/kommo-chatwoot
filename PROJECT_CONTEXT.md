@@ -3987,6 +3987,28 @@
      - Probado el parser con 6 casos en Node.js (`/help`, `/?`, `/agent`, `/agent mute`, `/agente MUTE`, error de sintaxis).
      - Exportado `workflows/telegram_to_n8n.json` y subido a `origin/main`.
 
+---
+
+### 127. Habilitación de IPTV Smarters en Dispositivos No Android para TVTotal24 (Latina) con URL `https://nk8ss.coo136.ch:443` (2026-12-27)
+
+* **Directiva y Solicitud del Usuario**:
+  - El agente IA de **TVTotal24 (Latina)** ya puede volver a recomendar el uso de **IPTV Smarters**, **únicamente cuando el dispositivo utilizado NO sea Android** (ej. Apple iOS/iPad/Apple TV/Mac o Smart TVs sin Android como Samsung/LG/VIDAA), indicando siempre que debe utilizarse la URL **`https://nk8ss.coo136.ch:443`**.
+  - En dispositivos Android se mantiene la recomendación prioritaria de la app oficial nativa **TotalTv Latina** (Downloader `5533902`), sin recomendar IPTV Smarters.
+
+* **Modificaciones Realizadas**:
+  1. **Prompt Maestro de TVTotal24 (`prompts/tvtotal24_prompt.md`)**:
+     - Actualizada la regla de servidores oficiales indicando `https://nk8ss.coo136.ch:443` como URL principal también para IPTV Smarters cuando se recomiende en dispositivos no Android.
+     - Levantada la prohibición en Apple (iPhone, iPad, Apple TV, Mac) y Smart TVs sin Android (Samsung, LG, VIDAA, WhaleOS), habilitando recomendar IPTV Smarters con la URL `https://nk8ss.coo136.ch:443` y manteniendo la restricción en Android.
+     - Reemplazado el bloque de prohibición total por la regla actualizada de uso de IPTV Smarters solo en no-Android y verificación de URL en caso de fallas.
+  2. **Base de Conocimiento (`knowledge/tvtotal24_latina_support.md`)**:
+     - Actualizadas las secciones de Apple, Smart TVs sin Android, Diagnóstico de Fallas (2.A), P6 y Sección 4 (*Registro de Consultas y Nuevos Casos Aprendidos*).
+  3. **Despliegue y Publicación en Producción en n8n**:
+     - `workflows/router_chatwoot_ia.json` (`n0zgnS1vlOGNcGNY` → `AI Agent - TVTotal24`): versión activa **`5187d03f-3086-4c16-ac09-d8eb9611388a`**.
+     - `workflows/agent_tvtotal24_latina.json` (`Vfweu0rjoTT3FUl1` → `AI Agent`): versión activa **`075bfe89-a19a-4b44-8806-9fba28d538b6`**.
+     - `workflows/telegram_to_n8n.json` (`TS2CADjNNn05jXBW` → `Preparar Instrucción Agente Directo`, sintaxis validada con `node -c`): versión activa **`a973cb07-9541-4718-b50f-5a867c8496f6`**.
+  4. **Exportación y Git**:
+     - Workflows exportados mediante `python3 workflows/export_workflows.py` y sincronizados con `origin/main`.
+
 
 
 

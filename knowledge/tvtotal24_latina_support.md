@@ -27,11 +27,11 @@ El servicio de TVTotal24 Latina está optimizado para dispositivos de streaming,
 
 ### B. Dispositivos Apple (iPhone, iPad, Apple TV, Mac)
 > ⛔ **Mandato Crítico — Exclusividad de Android y Cero App Nativa en iOS**: La aplicación oficial nativa TotalTv Latina **SOLO existe para dispositivos Android**. **NO existe ninguna aplicación de TotalTv en la App Store de Apple**. Está terminantemente prohibido indicar al cliente buscar "TotalTv" en la App Store o decir "Descarga la app TotalTv en tu iPhone".
-> ⛔ **Mandato de Prohibición de IPTV Smarters**: Queda TERMINANTEMENTE PROHIBIDO sugerir o recomendar la instalación o uso de IPTV Smarters (Smarters Player Lite, IPTV Smarters Pro, etc.) en dispositivos Apple.
+> ✅ **IPTV Smarters permitido en No-Android**: Al no ser un dispositivo Android, en Apple ya está permitido recomendar **IPTV Smarters** (ej. **Smarters Player Lite** / **IPTV Smarters**), indicando siempre la URL **`https://nk8ss.coo136.ch:443`**.
 
 1. En dispositivos Apple, el cliente **debe instalar un reproductor de terceros compatible** desde la **App Store** oficial de Apple.
 2. Recomendar instalar desde la App Store aplicaciones compatibles con API Xtream Codes como:
-   * **XCIPTV**, **XTREAM PLAYER**, **MEGA OTT**, **TIVIMATE**, **IPTV Pro** o **IBO Player**.
+   * **IPTV Smarters (Smarters Player Lite)**, **XCIPTV**, **XTREAM PLAYER**, **MEGA OTT**, **TIVIMATE**, **IPTV Pro** o **IBO Player**.
 3. Abrir la app seleccionada y elegir **"Login with Xtream Codes API"** (o **"Add User"**).
 4. Ingresar:
    - **Nombre:** TVTotal24 Latina
@@ -41,9 +41,9 @@ El servicio de TVTotal24 Latina está optimizado para dispositivos de streaming,
 
 ### C. Smart TVs sin Android (Samsung Tizen, LG WebOS, Hisense VIDAA, WhaleOS / Zeasn)
 1. Abrir la tienda oficial de aplicaciones del televisor (**Samsung Apps**, **LG Content Store**, **VIDAA App Store**, **Whale TV Store**).
-2. **Regla de Recomendación de Aplicaciones (SMART ONE como primera opción)**:
+2. **Regla de Recomendación de Aplicaciones (SMART ONE como primera opción / IPTV Smarters permitido en No-Android)**:
    - **Primera opción prioritaria**: Siempre que el cliente indique que su televisor es **sin Android**, o mencione directamente la marca **Samsung** o **LG**, **se recomienda SMART ONE (SmartOne IPTV) como la primera opción de aplicación**.
-   - ⛔ **Prohibición de IPTV Smarters**: Queda TERMINANTEMENTE PROHIBIDO sugerir IPTV Smarters o Smarters Pro para televisores Smart TV.
+   - ✅ **IPTV Smarters permitido en No-Android**: En televisores Smart TV sin Android también puede recomendarse **IPTV Smarters** (si está disponible en la tienda del televisor), indicando siempre utilizar la URL **`https://nk8ss.coo136.ch:443`**.
    - **Catálogo de aplicaciones compatibles disponibles en tienda**:
      * **Samsung Smart TV (Tizen)**: **SmartOne IPTV** *(primera opción)*, **IBO Player**, **HD Media Player**, **IPTV 4K**, **IPTV Pro**, **PRO Player**, **IPTV Stream Player**, **IPTV Play**, **IPTV OTT Player**.
      * **LG Smart TV (webOS)**: **SmartOne IPTV** *(primera opción)*, **IBO Player**, **HD Media Player**, **IPTV 4K**, **IPTV Pro**, **PRO Player**, **IPTV Stream Player**, **IPTV Play**, **IPTV OTT Player**.
@@ -90,13 +90,12 @@ El servicio de TVTotal24 Latina está optimizado para dispositivos de streaming,
 ## 2. DIAGNÓSTICO TÉCNICO Y SOLUCIÓN DE FALLAS FRECUENTES
 
 ### A. Problemas o Fallas con Aplicaciones Basadas en Smarters (IPTV Smarters, Smarters Pro, Smarters Player Lite, etc.)
-Cuando un cliente manifieste tener problemas con cualquier aplicación basada en Smarters (IPTV Smarters Player, IPTV Smarters Pro, Smarters Player Lite, Smarters Player, etc.):
-1. **Informar que la app presenta problemas**: Indicar amablemente al cliente que las aplicaciones de la familia Smarters actualmente están presentando problemas de funcionamiento y que es mucho mejor utilizar otra opción más estable.
-2. **Preguntar por su dispositivo**: Consultarle en qué dispositivo o televisor tiene instalado el servicio para orientarle sobre la mejor aplicación recomendada a utilizar.
-3. **Recomendar la app adecuada según su equipo**:
-   - **Android / Firestick / Google TV / Onn Box**: Utilizar la app oficial nativa TotalTv Latina descargada con Downloader (código `5533902`). Fallback: SmartOne IPTV.
-   - **Smart TV (Samsung, LG, VIDAA)**: SmartOne IPTV (primera opción con 15 días de prueba gratis, activación $5/año o $24 de por vida) o reproductores como IBO Player / IPTV Pro con Servidor / DNS `https://nk8ss.coo136.ch:443`. (¡Terminantemente prohibido recomendar Smarters!).
-   - **Apple (iPhone, iPad, Apple TV, Mac)**: Reproductores compatibles de la App Store como XCIPTV, Xtream Player, Mega OTT, Tivimate, IPTV Pro o IBO Player con Servidor / DNS `https://nk8ss.coo136.ch:443`.
+Cuando un cliente manifieste tener problemas de acceso o conexión con alguna aplicación basada en Smarters:
+1. **Verificar la URL / Servidor**: Confirmar que esté utilizando la URL oficial **`https://nk8ss.coo136.ch:443`**.
+2. **Si el problema persiste, orientar según su dispositivo**:
+   - **Android / Firestick / Google TV / Onn Box**: Indicar que en Android NO recomendamos IPTV Smarters sino nuestra app oficial nativa **TotalTv Latina** descargada con Downloader (código `5533902`). Fallback: SmartOne IPTV.
+   - **Smart TV (Samsung, LG, VIDAA)**: SmartOne IPTV (primera opción con 15 días de prueba gratis, activación $5/año o $24 de por vida), IBO Player / IPTV Pro o IPTV Smarters con URL **`https://nk8ss.coo136.ch:443`**.
+   - **Apple (iPhone, iPad, Apple TV, Mac)**: IPTV Smarters (Smarters Player Lite), XCIPTV, Xtream Player, Mega OTT, Tivimate, IPTV Pro o IBO Player con URL **`https://nk8ss.coo136.ch:443`**.
    - **Computadoras PC / Laptop**: Reproductores como VLC Player, Kodi o similares. Aclarar expresamente que no ofrecemos soporte técnico para ese tipo de aplicaciones y entregar únicamente los datos necesarios (Usuario, Contraseña, Servidor / DNS `https://nk8ss.coo136.ch:443` y Playlist M3U `https://nk8ss.coo136.ch:443/get.php?username={usuario}&password={contraseña}&type=m3u_plus&output=ts`). (Prohibido sugerir webplayer `player.cooteg.ch`).
 
 ### B. Canales con Buffer o Congelamiento
@@ -155,7 +154,7 @@ Cuando un cliente manifieste tener problemas con cualquier aplicación basada en
 
 ### P6: ¿Qué aplicaciones puedo usar en Smart TVs que no son Android y cómo se activan?
 - **R:** En televisores inteligentes con sistemas de fábrica (Samsung Tizen, LG webOS, Hisense VIDAA, WhaleOS), la aplicación recomendada como **primera opción es SMART ONE (SmartOne IPTV)**.
-  - Otras opciones compatibles de la tienda: **IBO Player**, **IPTV Pro**, **PRO Player**, **IPTV 4K**, **HD Media Player** o **IPTV Stream Player**. (Nota: Queda terminantemente prohibido sugerir IPTV Smarters).
+  - Otras opciones compatibles de la tienda: **IBO Player**, **IPTV Pro**, **PRO Player**, **IPTV 4K**, **HD Media Player**, **IPTV Stream Player** o **IPTV Smarters** (usando la URL `https://nk8ss.coo136.ch:443`).
   - **Activación**: Estas aplicaciones cuentan con prueba gratuita inicial. Si el cliente lo desea, **nosotros podemos ayudarle con la activación**:
     * **SmartOne IPTV:** **$5 USD** (por 1 año) o **$24 USD** (de por vida). *(Solo si el cliente manifiesta expresamente que se le ofreció el precio anterior de $4/año o $20 de por vida, se le respeta ese precio ($4/año o $20 lifetime; $4.40 / $22 USD con 10% de recargo). De lo contrario siempre se da el precio nuevo, sin decir a nadie que aumentó).*
     * **IBO Player:** **$20 USD** (de por vida).
@@ -168,18 +167,17 @@ Cuando un cliente manifieste tener problemas con cualquier aplicación basada en
 *(Esta sección se actualiza continuamente con nuevas dudas, consultas operativas y respuestas aprobadas por la administración para TVTotal24 Latina).*
 
 - **Caso — Dispositivos Apple (iPhone, iPad, Apple TV, Mac) y Exclusividad de Android:**
-  - *Instrucción:* La aplicación oficial nativa de TotalTv solo está disponible para Android. En dispositivos Apple NO existe app de TotalTv en la App Store; está estrictamente prohibido indicar que busquen "TotalTv" en la App Store. Queda TERMINANTEMENTE PROHIBIDO sugerir IPTV Smarters o Smarters Player Lite. En Apple se indica descargar reproductores compatibles de la App Store como XCIPTV, Xtream Player, Mega OTT, Tivimate, IPTV Pro o IBO Player e ingresar credenciales con Servidor / DNS: `https://nk8ss.coo136.ch:443`.
+  - *Instrucción:* La aplicación oficial nativa de TotalTv solo está disponible para Android. En dispositivos Apple NO existe app de TotalTv en la App Store; está estrictamente prohibido indicar que busquen "TotalTv" en la App Store. Al ser dispositivos NO Android, en Apple sí se puede recomendar **IPTV Smarters (Smarters Player Lite)** junto con XCIPTV, Xtream Player, Mega OTT, Tivimate, IPTV Pro o IBO Player, indicando usar la URL `https://nk8ss.coo136.ch:443`.
 - **Caso — Asignación Oficial de Servidor / DNS y Olvido de Direcciones Anteriores:**
   - *Instrucción:* TVTotal24 cuenta con las siguientes direcciones oficiales:
-    1. **Servidor / DNS General (`https://nk8ss.coo136.ch:443`)**: Dirección oficial y principal para reproductores Xtream Codes generales (**SmartOne IPTV**, **IBO Player**, **XCIPTV**, etc.).
-    2. **DNS para Smarters (`https://smrtssl.coot36.ch:443`)**: En caso de aplicaciones tipo Smarters (si el cliente ya cuenta con una app Smarters en uso).
+    1. **Servidor / DNS Oficial (`https://nk8ss.coo136.ch:443`)**: Dirección oficial y principal para aplicaciones en general (**SmartOne IPTV**, **IBO Player**, **XCIPTV**, etc.) **y para IPTV Smarters** cuando se recomiende en dispositivos no Android.
+    2. **DNS alternativo para Smarters (`https://smrtssl.coot36.ch:443`)**: Solo como respaldo si un cliente ya utilizaba Smarters con esa dirección.
     3. **Fuera de Servicio y Olvido Total de Servidores Anteriores**: Las URLs y servidores anteriores (`http://wk.wxn.ch:2095`, `http://smrts.wxn.ch:2095`, `http://wk.mvpl.uk:2082`, `http://cdn01link.uk:2095`, `http://node01hub.uk:2082`) han quedado FUERA DE SERVICIO, totalmente prohibidos y en desuso.
-- **Caso — Prohibición de sugerir IPTV Smarters y protocolo de atención ante fallas en apps Smarters:**
+- **Caso — Recomendación de IPTV Smarters (Solo Dispositivos No Android) y Atención ante Fallas:**
   - *Instrucción:*
-    1. **Prohibición de sugerir Smarters**: El agente de TVTotal24 tiene estrictamente prohibido recomendar o sugerir el uso de IPTV Smarters (IPTV Smarters Player, IPTV Smarters Pro, Smarters Player Lite, etc.) en cualquier dispositivo.
-    2. **Fallas en apps Smarters**: Cuando un cliente manifieste tener problemas con alguna app basada en Smarters (IPTV Smarters Player, IPTV Smarters Pro, Smarters Player Lite, Smarters Player, etc.):
-       - Indicar que tales aplicaciones actualmente están presentando problemas de funcionamiento y que es mejor utilizar otra opción más estable.
-       - Preguntar por su dispositivo o televisor para hacer la recomendación correspondiente sobre qué app utilizar.
+    1. **Habilitado solo en NO Android**: El agente de TVTotal24 ya puede recomendar **IPTV Smarters** únicamente cuando el dispositivo del cliente NO sea Android (ej. Apple iOS/Mac o Smart TVs sin Android), indicando siempre que debe usarse la URL **`https://nk8ss.coo136.ch:443`**.
+    2. **En dispositivos Android**: Se sigue recomendando la app oficial **TotalTv Latina** (Downloader `5533902`), NO IPTV Smarters.
+    3. **Fallas en apps Smarters**: Verificar primero que el cliente esté usando la URL `https://nk8ss.coo136.ch:443`; si persiste la falla, sugerir alternativa según el dispositivo.
 - **Caso — Dificultad para instalar aplicación con Downloader:**
   - *Instrucción:* Si el cliente reporta que no puede instalar la app con Downloader por problemas de permisos o configuración, se le suministra el video de YouTube explicativo: `https://www.youtube.com/watch?v=ffiUu9wsac8`. Si aun así no lo logra o insiste en que no puede, se le sugiere instalar SmartOne IPTV (15 días de prueba gratis, activación $5/año o $24 de por vida; solo $4/año o $20 lifetime si indica expresamente que se le dio ese precio previo; sin mencionar jamás que subió el precio), explicándole que para cargar sus credenciales puede visitar `https://smartone-iptv.com/` o facilitarnos la dirección MAC de su equipo para que nosotros se las carguemos directamente con el Servidor / DNS `https://nk8ss.coo136.ch:443`.
 - **Caso — Consulta de Tasa de Cambio para Pago Móvil (Tasa Oficial BCV):**
