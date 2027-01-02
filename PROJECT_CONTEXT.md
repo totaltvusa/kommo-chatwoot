@@ -4009,6 +4009,33 @@
   4. **Exportación y Git**:
      - Workflows exportados mediante `python3 workflows/export_workflows.py` y sincronizados con `origin/main`.
 
+---
+
+### 128. Retiro Definitivo de la Oferta de Meses Adicionales (3+1 y 12+3 hasta el 31 de Diciembre) en TVTotal24 / TotalTv Latina (2027-01-02)
+
+* **Directiva y Solicitud del Usuario**:
+  - Eliminar por completo la oferta de meses adicionales al comprar 3 meses (+1 mes gratis) o 12 meses (+3 meses gratis) que venció el 31 de diciembre, tanto en **TVTotal24** como en **TotalTv Latina** (verificando igualmente TotalTv USA).
+  - No debe mencionarse en lo absoluto que exista ni que haya existido dicha oferta.
+
+* **Modificaciones Realizadas**:
+  1. **Prompt Maestro de TVTotal24 / TotalTv Latina (`prompts/tvtotal24_prompt.md`)**:
+     - Eliminado el bloque de mandato `🎄 OFERTA ESPECIAL VIGENTE HASTA EL 31 DE DICIEMBRE (MANDATO OBLIGATORIO)` (incluyendo la mención de vigencia hasta el 31 de diciembre).
+     - Eliminadas las referencias a la oferta en las reglas de respuestas afirmativas post-prueba y saludos con intención de compra.
+     - Eliminados los bloques promocionales de las plantillas de planes y precios (inglés y español), restaurando la presentación limpia de precios estándar (1 Mes: $8 / Binance $5, 3 Meses: $24 / Binance $14, 6 Meses: $48, 12 Meses: $84 / Binance $50).
+  2. **Base de Conocimiento Técnico (`knowledge/tvtotal24_latina_support.md`)**:
+     - Eliminada la línea promocional de la pregunta frecuente P2 y removido el caso *"Oferta Especial de Fin de Año Vigente hasta el 31 de Diciembre"* de la Sección 4.
+  3. **Auditoría Transversal (TotalTv USA y Situaciones Temporales)**:
+     - Confirmadas `0` menciones en `prompts/agent_prompt.md` y `knowledge/totaltv_usa_support.md`.
+     - Confirmada la Data Table `situaciones_agentes` (`nAczHKLZ5FAsGWWz`) en n8n con `0` filas activas.
+  4. **Workflows Desplegados y Publicados en Producción en n8n**:
+     - `workflows/router_chatwoot_ia.json` (`n0zgnS1vlOGNcGNY` → `AI Agent - TVTotal24`): versión activa **`d3298763-d880-427a-b65d-07a1f0b92e40`**.
+     - `workflows/agent_tvtotal24_latina.json` (`Vfweu0rjoTT3FUl1` → `AI Agent`): versión activa **`d2cdd9b7-6c16-4045-a5fa-1577fb11f4a9`**.
+     - `workflows/telegram_to_n8n.json` (`TS2CADjNNn05jXBW` → `Preparar Instrucción Agente Directo`, sintaxis validada con `node --check`): versión activa **`5a0e8d14-0b42-4abb-88ec-a6141dbc3301`**.
+  5. **Exportación, Verificación y Git**:
+     - Re-exportados todos los workflows mediante `python3 workflows/export_workflows.py` verificando `0` referencias restantes en prompts, bases de conocimiento y workflows.
+     - Cambios confirmados y subidos a `origin/main`.
+
+
 
 
 
